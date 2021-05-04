@@ -272,6 +272,13 @@ public class SparqlUpdateExample
 }
 ```
 
+## Transactional API
+
+Stores which implement the ITransactionalStorage interface provide additional methods for to begin, and then either commit or rollback a transaction.
+
+**NOTE** The current Virtuoso storage provider (the `VirtuosoManager` class) does use transactions for updates, but does not yet implement the ITransactionalStorage interface. Instead this provider will only commit updates to the store when the `VirtuosoManager` instance is disposed (either by calling the Dispose() method directly or by wrapping the instance with a using() statement block).
+
+
 ## Async API 
 
 The Async API essentially mirrors the synchronous API except that every method signature requires two additional parameters which are a `VDS.RDF.Storage.ASyncStorageCallback` and Object which can be used to pass some state information to the callback.
@@ -279,3 +286,4 @@ The Async API essentially mirrors the synchronous API except that every method s
 The callback signature simply returns a reference to the `IAsyncStorageProvider` that is invoking the callback, a set of `VDS.RDF.Storage.AsyncStorageCallbackArgs` and the state information passed when the method was originally invoked.
 
 The advantage of the async API is that it means that HTTP based stores can be used on platforms where synchronous HTTP is not permitted (e.g. Windows Phone 7). Most of our `IStorageProvider` implementations also implement `IAsyncStorageProvider` as well.
+

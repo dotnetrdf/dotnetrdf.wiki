@@ -1,24 +1,9 @@
 # dotNetRDF Documentation
 
-This wiki serves as the primary source of documentation for users and developers and is divided into several main sections:
+## The documentation has now moved!
 
-* The [[User Guide|UserGuide]] covers general usage of the library including step by step introductory tutorials.  This should be the starting point for most users.
-* The [[Developer Guide|DeveloperGuide]] covers architectural discussions, coding standards and extensibility documentation.  This is intended for advanced users and project developers.
+To better support having multiple versions of the documentation available (especially as we start to make deep changes to the API for the 3.0 release) we have moved the documentation out of this wiki and on to the dotNetRDF website.
 
-## Important Links
+You can now find the documentation at https://dotnetrdf.org/docs/
 
-* [[FAQs]] - Questions we get asked frequently about the library
-* [[How To|HowTo]] - Quick snippets and examples
-* [[User Guide|UserGuide]] - Step by step articles on performing common tasks with dotNetRDF
-* [[Developer Guide|DeveloperGuide]] - Advanced topics for advanced users and extension developers
-* [[Support]] - Find out how to get more support for dotNetRDF
-
-### Note
-
-The latest version of the library is **2.6.4** which was released on **13th March 2021**
-
-Unless otherwise stated the documentation in the [[User Guide|UserGuide]] and [[Developer Guide|DeveloperGuide]] refers to the latest version of the library (which is noted above).  
-
-Unfortunately GitHub does not currently provide easy browsing of past versions of documentation.  Generally speaking there should be minimal differences between versions.
-
-Please note there may be a small window after a new release while we update our documentation when some pages may be inaccurate, if you find any inaccuracies please [[Contact Us|Support]] so we can resolve them ASAP.
+The wiki will no longer be updated.
